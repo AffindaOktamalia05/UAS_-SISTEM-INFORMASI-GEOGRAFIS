@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Analisis - Profil Kecamatan</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/chart-style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <nav>
+            <div class="logo">Profil Kecamatan</div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="latar-belakang.html">Latar Belakang</a></li>
+                <li><a href="peta.html">Peta</a></li>
+                <li><a href="data.html" class="active">Data</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= DATA ANALISIS SECTION ================= -->
+    <section id="data-analisis">
+        <div class="analysis-container">
+
+            <div class="chart-section">
+
+                <div style="text-align: center;">
+                    <h2 style="font-size: 1.6rem; color: #333; margin-bottom: 20px;">
+                        Analisis Spasial Balita Stunting di Kecamatan Semarang Utara
+                    </h2>
+                </div>
+
+                <!-- Grafik Batang 2022 dan 2023 -->
+                <div class="charts-container">
+                    <!-- Grafik 2022 -->
+                    <div class="chart-wrapper">
+                        <h3 style="color: #1e40af;">Tahun 2022</h3>
+                        <canvas id="chart2022"></canvas>
+                        <div class="chart-total" style="background: #dbeafe;">
+                            <p style="color: #1e40af; font-weight: 600;">Total Kecamatan</p>
+                            <p class="total-value" style="color: #1e3a8a;">206 balita</p>
+                        </div>
+                    </div>
+
+                    <!-- Grafik 2023 -->
+                    <div class="chart-wrapper">
+                        <h3 style="color: #059669;">Tahun 2023</h3>
+                        <canvas id="chart2023"></canvas>
+                        <div class="chart-total" style="background: #d1fae5;">
+                            <p style="color: #059669; font-weight: 600;">Total Kecamatan</p>
+                            <p class="total-value" style="color: #047857;">159 balita</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Summary Box -->
+                <div class="summary-box">
+                    <h3>Ringkasan Perubahan</h3>
+                    <div class="summary-grid">
+                        <div class="summary-item blue">
+                            <p>Tahun 2022</p>
+                            <p class="value">206 balita</p>
+                        </div>
+                        <div class="summary-item green">
+                            <p>Tahun 2023</p>
+                            <p class="value">159 balita</p>
+                        </div>
+                        <div class="summary-item emerald">
+                            <p>Penurunan</p>
+                            <p class="value">47 balita</p>
+                            <p class="percentage">(-22.8%)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p style="text-align: center; margin-top: 20px; font-size: 0.9rem; color: #555;">
+                    Desa/Kelurahan di Kecamatan Semarang Utara
+                </p>
+
+            </div>
+
+            <div class="info-section">
+
+                <div class="info-box">
+                    <h3>Informasi Data</h3>
+                    <div class="data-item">
+                        <span>Sumber Data:</span> Badan Pusat Statistik Kota Semarang
+                    </div>
+                    <div class="data-item">
+                        <span>Lokasi:</span> Kota Semarang
+                    </div>
+                    <div class="data-item">
+                        <span>Tahun Data:</span> 2022 - 2023
+                    </div>
+                </div>
+
+                <div class="analysis-box">
+                    <h3>Deskripsi Hasil Analisis</h3>
+                    <p>
+                        Kecamatan Semarang Utara menunjukkan tren positif dengan penurunan kasus stunting dari 206
+                        balita (2022) menjadi 159 balita (2023), atau turun 22,8%. Tanjung Mas dan Bandarharjo sebagai
+                        kelurahan dengan angka tertinggi berhasil menurunkan kasus secara signifikan dari 94 menjadi 70
+                        balita dan 61 menjadi 44 balita.
+                    </p>
+                    <p>
+                        Mayoritas kelurahan menunjukkan penurunan atau stabilitas kasus, kecuali Dadapsari yang
+                        mengalami kenaikan dari 14 menjadi 15 balita. Meskipun upaya penanganan menunjukkan hasil
+                        positif, distribusi kasus masih tidak merata dan memerlukan perhatian khusus pada kelurahan
+                        dengan konsentrasi tinggi seperti Tanjung Mas dan Bandarharjo.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        © 2025 Profil Kecamatan — All Rights Reserved
+    </footer>
+
+    <!-- Script harus di urutan ini -->
+    <script src="js/script.js"></script>
+    <script src="js/chart-script.js"></script>
+
+</body>
+
+</html>

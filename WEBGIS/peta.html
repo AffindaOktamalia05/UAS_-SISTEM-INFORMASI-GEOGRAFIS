@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Peta - Profil Kecamatan</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/peta.css" />
+</head>
+<body>
+
+    <!-- ================= HEADER ================= -->
+    <header>
+        <nav>
+            <div class="logo">Profil Kecamatan</div>
+            <div class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html">Beranda</a></li>
+                <li><a href="latar-belakang.html">Latar Belakang</a></li>
+                <li><a href="peta.html" class="active">Peta</a></li>
+                <li><a href="data.html">Data</a></li>
+                <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ================= PETA SECTION ================= -->
+    <div id="peta">
+        <h2>Peta Perbandingan</h2>
+        
+        <!-- Dual Map Container -->
+        <div class="dual-map-container">
+            <div class="map-wrapper">
+                <h3>Peta Tahun 2022</h3>
+                <iframe 
+                    loading="lazy" 
+                    allowfullscreen="" 
+                    referrerpolicy="no-referrer-when-downgrade" 
+                    src="file:///E:/qgis2web4/index.html">
+                </iframe>
+            </div>
+
+            <div class="map-wrapper">
+                <h3>Peta Tahun 2023</h3>
+                <iframe 
+                    loading="lazy" 
+                    allowfullscreen="" 
+                    referrerpolicy="no-referrer-when-downgrade" 
+                    src="file:///E:/qgis2web1/index.html">
+                </iframe>
+            </div>
+        </div>
+
+        <!-- Klasifikasi untuk kedua tahun -->
+        <section id="klasifikasi">
+            <h2>Analisis Data Banyaknya Balita Stunting Menurut Kelurahan di Kecamatan Semarang Utara</h2>
+
+            <div class="dual-klasifikasi-container">
+                
+                <!-- Klasifikasi 2022 -->
+                <div class="year-section">
+                    <h3>📊 Tahun 2022</h3>
+                    <div class="klasifikasi-container">
+                        <div class="klasifikasi-box tinggi">
+                            <h4>Tinggi ( > 60)</h4>
+                            <p>Bandarharjo, Tanjungmas, Panggung Lor.</p>
+                        </div>
+
+                        <div class="klasifikasi-box menengah">
+                            <h4>Menengah (21-60)</h4>
+                            <p>Kuningan, Dadapsari.</p>
+                        </div>
+
+                        <div class="klasifikasi-box rendah">
+                            <h4>Rendah (< 21)</h4>
+                            <p>Bulu Lor, Plombongan, Panggung Kidul, Purwosari.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Klasifikasi 2023 -->
+                <div class="year-section">
+                    <h3>📊 Tahun 2023</h3>
+                    <div class="klasifikasi-container">
+                        <div class="klasifikasi-box tinggi">
+                            <h4>Tinggi ( > 60)</h4>
+                            <p>Bandarharjo, Tanjungmas.</p>
+                        </div>
+
+                        <div class="klasifikasi-box menengah">
+                            <h4>Menengah (21-60)</h4>
+                            <p>Kuningan.</p>
+                        </div>
+
+                        <div class="klasifikasi-box rendah">
+                            <h4>Rendah (< 21)</h4>
+                            <p>Bulu Lor, Plombongan, Panggung Kidul, Panggung Lor, Purwosari, Dadapsari.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+    <footer>
+        <p>&copy; Peta Analisis Spasial Balita Stunting di Kecamatan Semarang Utara Tahun 2022-2023</p>
+        <p>© 2025 Profil Kecamatan — All Rights Reserved</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
